@@ -1,10 +1,13 @@
 ---
 title: Introduction
-excerpt: This page provides an overview of Cerb, a customizable web-based platform
-  designed for automating customer service inboxes and workflows.
-summary: This page provides an overview of Cerb, a customizable web-based platform
-  designed for automating customer service inboxes and workflows. Cerb has evolved over
-  24 years, integrating with API-based services to automate digital workflows using
+excerpt: This page provides an overview of Cerb, customer support for human + AI teams,
+  built on shared mailboxes, worklists, and automation.
+summary: This page provides an overview of Cerb, customer support for human + AI teams. It's
+  built on shared mailboxes, worklists, and automation refined over 24 years, and flexible
+  enough for anything a team runs on email. Cerb ships with a built-in harness for building
+  AI teammates, each with its own mix of skills, tools, and knowledge -- an agent is a worker
+  record that can own a ticket, be mentioned, and join a group. Cerb integrates with API-based
+  services to automate digital workflows using
   its KATA language and browser-based tools. It allows teams to create personalized
   workspaces with customizable widgets and manage various tasks through custom records
   and fields. Common use cases include transforming standard email systems into high-volume
@@ -30,7 +33,9 @@ jumbotron:
 
 # What is Cerb?
 
-[**Cerb**](/) automates customer service inboxes and workflows. It has continuously evolved for over 24 years based on the feedback of thousands of teams around the world. Cerb is used by everyone from solo founders to 1,000+ person enterprises managing millions of customer requests.
+[**Cerb**](/) is customer support for human + AI teams. It's built on shared mailboxes, worklists, and automation, refined over 24 years on the feedback of thousands of teams around the world -- from solo founders to 1,000+ person enterprises managing millions of customer requests. It's built for support, and flexible enough for anything your team runs on email.
+
+Cerb ships with a built-in harness for building [AI teammates](/docs/agents/), each with its own mix of skills, tools, and knowledge. An agent is a [worker](/docs/workers/) record, so it can own a ticket, be `@mentioned`, and join a [group](/docs/groups/), exactly like the people it works alongside.
 
 Cerb integrates with any API-based service. It can automate nearly any repetitive digital workflow with its specialized [KATA](/docs/kata/) language and browser-based coding tools. [Automations](/docs/automations/) add conditional actions to any event. [Interactions](/docs/interactions/) extend any toolbar for complex multistep workflows that require user input.
 

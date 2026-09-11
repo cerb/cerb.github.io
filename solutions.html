@@ -66,4 +66,13 @@ jumbotron:
   </a>
 {% endfor %}
 </div>
+{% if group.name == 'integrations' %}
+<p class="solutions-section-footnote">
+	These are the integrations we've written up, not the ones Cerb can reach. Anything with an API
+	is fair game through <a href="/docs/connected-services/">connected services</a>, which handle
+	credentials for OAuth 2.0, OAuth 1.0a, OpenID Connect, SAML, bearer tokens, API keys, HTTP Basic
+	Auth, LDAP, and Amazon Web Services &mdash; and <a href="/docs/plugins/extensions/points/cerb.connected_service.provider/">plugins can add
+	their own</a>.
+</p>
+{% endif %}
 {% endfor %}

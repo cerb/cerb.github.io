@@ -8,6 +8,8 @@ summary: This page explains the concept of an organization within Cerb, describi
   from any associated contact. This is particularly useful in a business-to-business
   (B2B) context for tracking utilized products and services.
 permalink: /docs/orgs/
+redirect_from:
+  - /docs/organizations/
 jumbotron:
   title: Organizations
   tagline: The audience you serve

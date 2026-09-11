@@ -1654,6 +1654,23 @@ span.client-kiva-org { background-position: -875px -760px; }
 	&#bots svg { color: rgb(200, 180, 100); }
 }
 
+.solutions-section-footnote {
+	font-size: 0.85em;
+	color: rgb(140, 140, 140);
+	line-height: 1.5;
+	margin: 14px 2px 0;
+	max-width: 70ch;
+
+	a {
+		color: rgb(170, 170, 170);
+		text-decoration: underline;
+
+		&:hover {
+			color: rgb(210, 210, 210);
+		}
+	}
+}
+
 .docs-grid {
 	display: grid;
 	grid-template-columns: repeat(2, 1fr);

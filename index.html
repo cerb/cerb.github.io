@@ -1,25 +1,26 @@
 ---
 layout: default
-title: A collaboration platform with AI teammates
-excerpt: Cerb is a collaboration platform with a built-in harness for building AI team members, each with its own mix of skills, tools, and knowledge.
-summary: "Cerb is a collaboration platform with a built-in harness for building AI team members,
-  each with its own mix of skills, tools, and knowledge. An agent sits beside your mail replies,
+title: Customer support for human + AI teams
+excerpt: Cerb is customer support for human + AI teams -- shared mailboxes, worklists and automation refined over 24 years, with AI teammates that own tickets, draft replies, and work beside you on every screen.
+summary: "Cerb is customer support for human + AI teams, built on twenty-four years of shared
+  mailboxes, worklists, and automation, and flexible enough for anything a team runs on email.
+  Every installation includes a harness for building AI teammates, each with its own mix of
+  skills, tools, and knowledge. An agent sits beside your mail replies,
   worklists, automation editor, and command bar from the moment you install -- reading what you
   have open and working on it with you. Cerb ships its own documentation as an agent filesystem
   and a volume of skills for automations, scripting, search, records, data queries, icons, and
   replies, plus a terminal into the platform so an agent can look up the record types and fields
   your installation actually has. A dozen model providers work out of the box, including a local
   model on your own hardware. An agent is an ordinary worker record, so it can own a ticket, be
-  mentioned, join a group, and hold its own credentials. Underneath is what Cerb has been for
-  twenty-four years -- shared mailboxes become records you can search, filter, chart, and automate
-  against with KATA. Self-hosting is free forever with unlimited workers and seats, no license key,
+  mentioned, join a group, and hold its own credentials. Shared mailboxes become records you can
+  search, filter, chart, and automate against with KATA. Self-hosting is free forever with unlimited workers and seats, no license key,
   and no registration."
 ---
 
 <section class="home-hero">
 	<div class="hero-text">
-		<h1>A collaboration platform with a harness for building AI teammates</h1>
-		<p>Each agent gets its own mix of skills, tools, and knowledge -- and works beside you on every screen Cerb has, from the moment you install it.</p>
+		<h1>Customer support for human + AI teams</h1>
+		<p>Shared mailboxes, worklists and automation, refined over 24 years -- now with AI teammates that own tickets, draft replies, and work beside you on every screen. Built for support, flexible enough for anything your team runs on email.</p>
 	</div>
 	<div class="hero-video">
         <p class="youtube-video-container"><iframe width="1280" height="720" src="https://www.youtube.com/embed/i5UIqBvROiM" title="" frameBorder="0"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe></p>
@@ -84,19 +85,19 @@ git clone https://github.com/cerb/cerb-docker/
 {% highlight bash %}
 {% raw %}
 cd cerb-docker/cerb-caddy-mysql
-cat .env
+cp .env-template .env
 {% endraw %}
 {% endhighlight %}
     </div>
 	<div class="docker-code">
 {% highlight bash %}
 {% raw %}
-docker compose up --build
+docker compose up
 {% endraw %}
 {% endhighlight %}
 	</div>
     <div class="docker-instructions">
-        Open your web browser to <code>http://localhost/</code> at the port you configured and accept the self-signed SSL certificate.
+        Open your web browser to <code>http://localhost/</code> and follow the guided installer. Give it a few seconds if the first load errors while the database initializes.
     </div>
     <div class="docker-instructions">
         <a href="/docs/installation/docker/" class="feature-link">Read the full instructions</a>
