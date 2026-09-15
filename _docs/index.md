@@ -3,7 +3,8 @@ title: Documentation
 excerpt: Guides and references for Cerb -- from getting started to advanced automation with KATA.
 summary: This webpage serves as a comprehensive documentation hub for Cerb, covering
   various guides and references essential for different user roles. It opens by describing what
-  Cerb is -- customer support for human + AI teams, with a built-in harness for building AI teammates, each
+  Cerb is -- shared inboxes that let human + AI teams route, automate, and integrate any work that
+  arrives, and hand it to a person or an AI teammate, with a built-in harness for building AI teammates, each
   with its own mix of skills, tools, and knowledge, sitting beside your mail replies, worklists,
   automation editor, and command bar, built on shared mailboxes and records you can search,
   filter, chart, and automate against with KATA, and free to self-host forever. It includes an
@@ -29,7 +30,7 @@ jumbotron:
       url: /resources/
 ---
 
-**Cerb** is customer support for human + AI teams. It's built on shared mailboxes, worklists and automation, flexible enough for anything your team runs on email, and ships with a built-in harness for building AI teammates, each with its own mix of skills, tools, and knowledge.
+**Cerb** gives human + AI teams shared inboxes for any work that arrives -- routed, automated, integrated with anything, and handed to a person or an AI teammate who sees it through. It's built on shared mailboxes, worklists and automation, and ships with a built-in harness for building AI teammates, each with its own mix of skills, tools, and knowledge.
 
 An [agent](/docs/agents/) sits beside your mail replies, your [worklists](/docs/worklists/), your [automation](/docs/automations/) editor and your command bar -- every surface Cerb has -- from the moment you install it. It reads whatever you have open and works on it with you, rather than describing a change and leaving you to make it. The mix ships with the product: Cerb's own documentation arrives as an [agent filesystem](/docs/records/types/agent_filesystem/), alongside a volume of skills covering automations, scripting, search, records, data queries, icons and replies, and a terminal into the platform so an agent can look up the record types and fields your installation actually has rather than guessing at them. The model is yours to choose -- an [agent model](/docs/records/types/agent_model/) is an ordinary record holding a provider, its credentials, an endpoint, and what that model is good at, and pointing one at a machine under your desk works the same way as any hosted provider.
 
